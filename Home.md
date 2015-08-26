@@ -5,8 +5,8 @@ Stereo compiles https://sourceforge.net/projects/stereo/files/ .
 
 ***
 
-STEREO IS THE WHOLE FAMILY OF STEREOs, so includes Stereo2 project. 
-STEREO is hierarchilly the FATHER of STEREOs    
+STEREO IS THE WHOLE FAMILY OF STEREOs, so includes Stereo2 project.  
+STEREO is hierarchically the FATHER of STEREOs    
 STEREO is up to date from 2015, STEREO2 is deprecated from 2015.    
 STEREO **follows** STEREO2
 
