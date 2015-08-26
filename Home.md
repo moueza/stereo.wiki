@@ -22,5 +22,6 @@ And main stable versions(Linux like : XX.XX.??) will be coupled with alphabetic 
 **3.0.0** = **Stereo Origin **    
 **3.1.0** = **Stereo Anemone **    
 **3.2.0** = **Stereo Bat **    
+
 ***
 By Peter MOUEZA
