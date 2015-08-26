@@ -13,7 +13,7 @@ STEREO **follows** STEREO2
 
 # AIM
 Automatic 3D scene reconstruction from images(buildings, clothe, skinning of body), without constraint of expansive and time consuming, time delay and remote accessibility of laser measuring acquisition.   
-That way it could be useful for software like Blender for modelling, like Makehuman.
+That way, it could be useful for software like wonderful Blender for modelling, like Makehuman.
 
 
 # ROADMAP
