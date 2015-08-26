@@ -12,7 +12,7 @@ STEREO **follows** STEREO2
 
 
 # AIM
-Automatic 3D scene reconstrution from images(buildings, clothe, skinning of body), without constraint of expansive and time consuming, time delay and remote accessibility of laser measuring acquisition
+Automatic 3D scene reconstruction from images(buildings, clothe, skinning of body), without constraint of expansive and time consuming, time delay and remote accessibility of laser measuring acquisition
 
 # ROADMAP
 It starts from stereo2 ([https://github.com/moueza/stereo2](https://github.com/moueza/stereo2))=2.99 to 3.0. 2.99=3.00 but 3.00 highlights a new generation from stereo2(=2.99=[https://code.google.com/p/stereo2/](https://code.google.com/p/stereo2/)=[https://github.com/moueza/stereo2](https://github.com/moueza/stereo2))   
