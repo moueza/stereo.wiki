@@ -10,6 +10,9 @@ STEREO is hierarchically the FATHER of STEREOs
 STEREO is up to date from 2015, STEREO2 is deprecated from 2015.    
 STEREO **follows** STEREO2
 
+***
+Stereo is hosted here because of the death of Google Code where STEREO2 was hosted.
+
 
 # AIM
 Automatic 3D scene reconstruction from images(buildings, clothe, skinning of body), without constraint of expansive and time consuming, time delay and remote accessibility of laser measuring acquisition.   
