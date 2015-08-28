@@ -22,9 +22,9 @@ That way, it could be useful for software like wonderful Blender for modelling, 
 # ROADMAP
 It starts from stereo2 ([https://github.com/moueza/stereo2](https://github.com/moueza/stereo2))=2.99 to 3.0. 2.99=3.00 but 3.00 highlights a new generation from stereo2(=2.99=[https://code.google.com/p/stereo2/](https://code.google.com/p/stereo2/)=[https://github.com/moueza/stereo2](https://github.com/moueza/stereo2))   
 And main stable versions(Linux like : XX.XX.??) will be coupled with alphabetic sorted beings from phylogenetic evolution.    
-*3.0.0 = Stereo Origin   
-  3.1.0 = Stereo Anemone    
-  3.2.0 = Stereo Bat  *  
+  **3.0.0 = Stereo Origin   **
+  **3.1.0 = Stereo Anemone    **
+  **3.2.0 = Stereo Bat  **
 
 ***
 By Peter MOUEZA
